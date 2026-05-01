@@ -28,4 +28,4 @@ INSERT INTO students VALUES ('2024-008', 'Liam', 'S.', 'O''Connor', 'Male', '11/
 INSERT INTO students VALUES ('2024-009', 'Anya', 'T.', 'Singh', 'Female', '01/06/2012', 'New Delhi', 'anya.s@email.com', '09667778888', 'Rosal', 'Blue');
 INSERT INTO students VALUES ('2024-010', 'Lucas', 'P.', 'Mueller', 'Male', '03/22/2011', 'Berlin', 'lucas.m@email.com', '09778889999', 'Sampaguita', 'Red');
 
-COMMIT;
+COMMIT;-- Finalized by lmdm
